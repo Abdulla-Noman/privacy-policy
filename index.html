@@ -3,166 +3,484 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Flutter Book</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Official Privacy Policy for Flutter Book — Learn Flutter & Dart, Interactive Widgets, UI Kits & Quizzes.">
+    <title>Privacy Policy — Flutter Book</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg: #f1f5f9;
+            --surface: #ffffff;
+            --surface-muted: #f8fafc;
+            --border: #e2e8f0;
+            --text: #334155;
+            --text-strong: #0f172a;
+            --text-muted: #64748b;
+            --accent: #0284c7;
+            --accent-soft: #e0f2fe;
+            --accent-deep: #0369a1;
+            --success-bg: #ecfdf5;
+            --success-border: #a7f3d0;
+            --success-text: #065f46;
+            --shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.12), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0b1120;
+                --surface: #131c2e;
+                --surface-muted: #0f172a;
+                --border: #1e293b;
+                --text: #cbd5e1;
+                --text-strong: #f8fafc;
+                --text-muted: #94a3b8;
+                --accent: #38bdf8;
+                --accent-soft: rgba(56, 189, 248, 0.12);
+                --accent-deep: #7dd3fc;
+                --success-bg: rgba(16, 185, 129, 0.12);
+                --success-border: rgba(16, 185, 129, 0.3);
+                --success-text: #6ee7b7;
+                --shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.5);
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: 'Inter', sans-serif;
-            line-height: 1.65;
-            color: #334155;
-            max-width: 800px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            padding: 32px 16px 56px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 860px;
             margin: 0 auto;
-            padding: 40px 20px;
-            background-color: #f8fafc;
         }
-        .card {
-            background: white;
-            padding: 40px;
-            border-radius: 24px;
-            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 20px;
         }
-        h1 {
-            color: #0f172a;
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-strong);
             font-weight: 800;
-            font-size: 2.4rem;
-            margin-bottom: 0.4rem;
+            font-size: 1.15rem;
+            letter-spacing: -0.02em;
         }
+
+        .brand-badge {
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #0284c7, #38bdf8);
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.95rem;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+        }
+
+        .nav-links {
+            display: inline-flex;
+            gap: 8px;
+            background: var(--surface);
+            padding: 5px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+        }
+
+        .nav-links a {
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--text-muted);
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .nav-links a.active {
+            background: var(--accent-soft);
+            color: var(--accent-deep);
+        }
+
+        .nav-links a:hover:not(.active) {
+            color: var(--text-strong);
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 44px 42px;
+            box-shadow: var(--shadow);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-deep);
+            background: var(--accent-soft);
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            color: var(--text-strong);
+            font-weight: 800;
+            font-size: 2.25rem;
+            line-height: 1.2;
+            letter-spacing: -0.03em;
+            margin: 0 0 10px;
+        }
+
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .meta-row code {
+            background: var(--surface-muted);
+            border: 1px solid var(--border);
+            padding: 2px 7px;
+            border-radius: 6px;
+            font-size: 0.82rem;
+            color: var(--text-strong);
+        }
+
         h2 {
-            color: #1e293b;
+            color: var(--text-strong);
             font-weight: 700;
-            margin-top: 2rem;
-            border-bottom: 2px solid #f1f5f9;
+            font-size: 1.3rem;
+            letter-spacing: -0.015em;
+            margin: 2.2rem 0 0.75rem;
             padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border);
         }
+
         h3 {
-            color: #334155;
-            font-weight: 700;
-            margin-top: 1.25rem;
-            font-size: 1.05rem;
+            color: var(--text-strong);
+            font-weight: 600;
+            font-size: 1.02rem;
+            margin: 1.3rem 0 0.5rem;
         }
+
+        p {
+            margin: 0 0 1rem;
+        }
+
         a {
-            color: #0284c7;
+            color: var(--accent);
             text-decoration: none;
             font-weight: 600;
         }
+
         a:hover {
             text-decoration: underline;
         }
-        .last-updated {
-            color: #64748b;
-            font-size: 0.9rem;
-            margin-bottom: 2rem;
-        }
+
         ul {
             padding-left: 20px;
+            margin: 0.5rem 0 1rem;
         }
+
         li {
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
+
+        .summary-table-wrap {
+            overflow-x: auto;
+            margin: 1.25rem 0;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        th {
+            background: var(--surface-muted);
+            color: var(--text-strong);
+            font-weight: 700;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
         .highlight-box {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            padding: 16px 20px;
+            background: var(--surface-muted);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            padding: 18px 20px;
             border-radius: 14px;
-            margin: 1rem 0;
+            margin: 1.25rem 0;
         }
-        .contact-info {
-            background: #f1f5f9;
-            padding: 20px 24px;
+
+        .highlight-box ul {
+            margin-bottom: 0;
+        }
+
+        .safe-banner {
+            background: var(--success-bg);
+            border: 1px solid var(--success-border);
+            color: var(--success-text);
+            padding: 14px 18px;
             border-radius: 14px;
-            margin-top: 2rem;
+            font-size: 0.92rem;
+            margin: 1rem 0 1.5rem;
         }
-        .contact-info h2 {
+
+        .contact-card {
+            background: var(--surface-muted);
+            border: 1px solid var(--border);
+            padding: 24px 26px;
+            border-radius: 16px;
+            margin-top: 2.2rem;
+        }
+
+        .contact-card h2 {
             margin-top: 0;
             border-bottom: none;
             padding-bottom: 0;
         }
-        @media (max-width: 600px) {
-            body { padding: 20px 15px; }
-            .card { padding: 25px; }
-            h1 { font-size: 1.8rem; }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .contact-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px 14px;
+            font-size: 0.9rem;
+        }
+
+        .contact-item span {
+            display: block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 2px;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 18px 12px 40px; }
+            .card { padding: 26px 20px; border-radius: 18px; }
+            h1 { font-size: 1.75rem; }
+            h2 { font-size: 1.15rem; }
         }
     </style>
 </head>
 <body>
+<div class="container">
+    <header class="top-nav">
+        <a class="brand" href="./">
+            <span class="brand-badge">FB</span>
+            <span>Flutter Book</span>
+        </a>
+        <nav class="nav-links" aria-label="Legal Navigation">
+            <a href="./" class="active">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
+        </nav>
+    </header>
 
-<div class="card">
-    <h1>Privacy Policy</h1>
-    <p class="last-updated">Last Updated: November 22, 2026</p>
+    <main class="card">
+        <span class="eyebrow">Official Legal Document</span>
+        <h1>Privacy Policy</h1>
+        <div class="meta-row">
+            <span><strong>Last Updated:</strong> December 21, 2026</span>
+            <span><strong>Developer:</strong> Abdulla Al Noman</span>
+            <span><strong>App ID:</strong> <code>com.abdullaalnoman.flutterbook</code></span>
+        </div>
 
-    <p>Abdulla Al Noman We operates the <strong>Flutter Book</strong> mobile application (the "Service"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.</p>
+        <p><strong>Abdulla Al Noman</strong> operates the <strong>Flutter Book</strong> mobile application (the "Service"). This Privacy Policy explains what information is collected when you use Flutter Book, how third-party services such as Google AdMob and Firebase process data, and how you can control or delete your data.</p>
 
-    <h2>1. Information Collection and Use</h2>
-    <p>We collect several different types of information for various purposes to provide, improve, and support our Service.</p>
+        <div class="safe-banner">
+            <strong>Quick Summary:</strong> Flutter Book is a free educational app. Most learning progress, bookmarks, quizzes, and streaks stay locally on your device. We use <strong>Google AdMob</strong> (for ads) and <strong>Google Firebase</strong> (for analytics, notifications, and optional demo labs). All network traffic is encrypted in transit via HTTPS/TLS.
+        </div>
 
-    <h3>Information You Provide &amp; App Activity</h3>
-    <ul>
-        <li><strong>Email Address:</strong> Collected only if you choose to use interactive Firebase Authentication demo/sign-in features.</li>
-        <li><strong>Learning Progress &amp; Preferences:</strong> Completed lessons, quiz scores, bookmarks, streaks, and theme preferences.</li>
-        <li><strong>Device &amp; Diagnostics Information:</strong> Device model, operating system version, app version, crash logs, and general app performance diagnostics.</li>
-        <li><strong>Advertising Identifiers:</strong> Device advertising IDs (such as Google Advertising ID on Android or IDFA on iOS), IP address, and ad interaction data collected by our advertising partner (Google AdMob) as described below.</li>
-    </ul>
+        <h2>1. Data Safety &amp; Collection Overview</h2>
+        <p>The table below summarizes data types processed by Flutter Book and its integrated SDKs, aligned with Google Play Data Safety standards:</p>
 
-    <h2>2. Advertising &amp; Google AdMob</h2>
-    <p>Flutter Book displays banner advertisements served by <strong>Google AdMob</strong> (provided by Google LLC) to help keep our educational content free.</p>
-    <ul>
-        <li><strong>Data Used by AdMob:</strong> Google and its certified advertising partners may collect and use device identifiers (such as the Google Advertising ID), IP address (which may be used to estimate general location), device information, and ad interaction metrics to serve ads, measure ad performance, and prevent fraud or invalid traffic.</li>
-        <li><strong>Personalized &amp; Non-Personalized Ads:</strong> Depending on your region and consent choices, AdMob may serve personalized ads (based on your interests) or non-personalized ads (based on contextual information rather than your past behavior).</li>
-        <li><strong>Google Privacy Information:</strong> To learn more about how Google uses data when you use our app, please visit <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
-    </ul>
+        <div class="summary-table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Data Type</th>
+                        <th>Collected / Shared</th>
+                        <th>Purpose</th>
+                        <th>Provider</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Device or Other IDs</strong><br>(Advertising ID, Firebase Instance ID)</td>
+                        <td>Collected &amp; Shared (for ads)</td>
+                        <td>Advertising, Analytics, Fraud Prevention, Push Notifications</td>
+                        <td>Google AdMob, Firebase</td>
+                    </tr>
+                    <tr>
+                        <td><strong>App Activity</strong><br>(Screen views, app interactions, ad impressions)</td>
+                        <td>Collected</td>
+                        <td>Analytics, Improving App Experience, Ad Measurement</td>
+                        <td>Google Analytics for Firebase, AdMob</td>
+                    </tr>
+                    <tr>
+                        <td><strong>App Info &amp; Diagnostics</strong><br>(Device model, OS version, app version, crash/performance signals)</td>
+                        <td>Collected</td>
+                        <td>App Functionality, Stability &amp; Diagnostics</td>
+                        <td>Google Firebase, AdMob</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Optional Email Address</strong><br>(Only if you use the Firebase Auth learning lab)</td>
+                        <td>Collected (Optional)</td>
+                        <td>Educational Authentication Demo</td>
+                        <td>Firebase Authentication</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-    <div class="highlight-box">
-        <strong>Managing Your Ad &amp; Consent Preferences:</strong>
+        <h2>2. Advertising &amp; Google AdMob</h2>
+        <p>To keep Flutter Book free for learners worldwide, we display advertisements provided by <strong>Google AdMob</strong> (Google LLC), including:</p>
         <ul>
-            <li><strong>In-App Consent (EEA, UK, Switzerland &amp; Applicable US States):</strong> We use Google's User Messaging Platform (UMP) to request your consent where required by law. You can review, change, or withdraw your consent at any time inside Flutter Book via <strong>Settings → Privacy &amp; Ad Preferences</strong> (displayed in applicable regions).</li>
-            <li><strong>Device-Level Controls:</strong> You can reset or limit personalized ads at any time in your device settings (<strong>Android:</strong> Settings → Google → Ads; <strong>iOS:</strong> Settings → Privacy &amp; Security → Tracking) or via <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</li>
+            <li><strong>Banner Ads:</strong> Non-intrusive persistent banners placed along designated screen edges.</li>
+            <li><strong>Interstitial Ads:</strong> Occasional full-screen ads shown at natural learning breaks with strict frequency caps.</li>
+            <li><strong>Rewarded Ads (Opt-In Only):</strong> Optional video ads that you voluntarily choose to watch to temporarily unlock select features such as UI gallery previews or code copy actions.</li>
         </ul>
-    </div>
+        <p>Google and its certified advertising partners may collect and use device identifiers (such as the Google Advertising ID on Android or IDFA on iOS), approximate location derived from IP address, device specifications, and ad interaction metrics to deliver relevant ads, cap frequency, measure performance, and prevent invalid traffic.</p>
+        <p>To learn more about how Google processes advertising data, please review <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
 
-    <h2>3. Third-Party Services</h2>
-    <p>We use trusted third-party services to power Flutter Book's educational, notification, and advertising features. Each third-party provider governs its data handling under its own privacy policy:</p>
-    <ul>
-        <li><strong>Google AdMob:</strong> Serving banner advertisements and managing user ad consent (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>).</li>
-        <li><strong>Firebase Authentication &amp; Cloud Firestore:</strong> Powering interactive Firebase learning labs and cloud features (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a>).</li>
-        <li><strong>Firebase Cloud Messaging (FCM):</strong> Delivering optional daily learning reminders and push notifications.</li>
-        <li><strong>Google AI (Gemini):</strong> Powering interactive AI chat and code explanation educational demos.</li>
-        <li><strong>Google ML Kit:</strong> On-device processing for Image Labeling, Text Recognition, Barcode Scanning, Face Detection, and Document Scanner labs.</li>
-    </ul>
+        <div class="highlight-box">
+            <strong>Your Ad &amp; Consent Controls:</strong>
+            <ul>
+                <li><strong>In-App Consent (EEA, UK, Switzerland &amp; Applicable US States):</strong> We use Google's User Messaging Platform (UMP) to request your consent before serving personalized ads where required by law. You can review, change, or withdraw your consent anytime inside the app via <strong>Settings &rarr; Privacy &amp; Ad Preferences</strong> (shown in applicable regions).</li>
+                <li><strong>Device-Level Ad Settings:</strong> You can reset or opt out of personalized advertising anytime in your device settings (<strong>Android:</strong> Settings &rarr; Google &rarr; Ads; <strong>iOS:</strong> Settings &rarr; Privacy &amp; Security &rarr; Tracking) or via <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google Ad Settings</a>.</li>
+            </ul>
+        </div>
 
-    <h2>4. App Permissions</h2>
-    <p>To provide a complete learning experience, Flutter Book may request access to:</p>
-    <ul>
-        <li><strong>Internet &amp; Network State:</strong> Required to load external documentation, run API/Firebase labs, and display advertisements.</li>
-        <li><strong>Notifications:</strong> Used for optional daily learning reminders to help you stay consistent. You can disable these at any time in your device settings.</li>
-        <li><strong>Camera:</strong> Used strictly when you open the "Image Picker" or "ML Kit" educational labs. We do not store your photos on our servers.</li>
-    </ul>
+        <h2>3. Analytics &amp; Third-Party Services</h2>
+        <p>Flutter Book integrates trusted Google &amp; Firebase services to deliver educational features, measure app quality, and send optional reminders. Each provider governs data under its own privacy policy:</p>
+        <ul>
+            <li><strong>Google Analytics for Firebase:</strong> Collects aggregated usage statistics (such as screen views, session duration, and feature engagement) to help us improve lessons, fix issues, and measure AdMob ARPU. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>)</li>
+            <li><strong>Google AdMob:</strong> Displays Banner, Interstitial, and opt-in Rewarded advertisements and manages UMP consent. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)</li>
+            <li><strong>Firebase Authentication &amp; Cloud Firestore:</strong> Powers optional interactive Firebase learning labs inside the Advanced section.</li>
+            <li><strong>Firebase Cloud Messaging (FCM) &amp; Remote Config:</strong> Delivers optional daily study reminders, push notifications, and safe app configuration updates.</li>
+            <li><strong>Google Play In-App Review:</strong> Enables optional, native in-app rating prompts via Google Play Services without collecting additional personal data.</li>
+            <li><strong>Google AI (Gemini):</strong> Powers optional interactive AI demo labs. Any prompt you manually submit inside the AI lab is sent to Google's Gemini API solely to generate the educational response.</li>
+            <li><strong>Google ML Kit (On-Device):</strong> Image Labeling, Text Recognition (OCR), Barcode Scanning, Face Detection, and Document Scanner demos run <strong>on-device</strong>. Camera frames and images used in ML Kit labs are not uploaded to our servers.</li>
+        </ul>
 
-    <h2>5. Local Storage</h2>
-    <p>Flutter Book uses local on-device storage (Hive, SharedPreferences, and SQLite/Sembast) to save your learning progress, streaks, bookmarks, theme settings, and offline lab examples. You can remove this local data at any time by clearing app data in your device settings or uninstalling the app.</p>
+        <h2>4. App Permissions</h2>
+        <p>Flutter Book requests only the permissions required for specific features:</p>
+        <ul>
+            <li><strong>Internet &amp; Network State:</strong> Required to load official Flutter documentation links, run API/Firebase/AI learning labs, sync analytics, and display ads.</li>
+            <li><strong>Notifications (Optional):</strong> Used for daily learning reminders and update alerts. You can disable notifications anytime in your device settings.</li>
+            <li><strong>Camera (Optional, On-Demand):</strong> Requested strictly when you open the Camera, Image Picker, or ML Kit educational labs. We never collect, store, or transmit your photos to our servers.</li>
+        </ul>
 
-    <h2>6. Children's Privacy</h2>
-    <p>Our Service is not directed to children under the age of 13 (or the minimum digital consent age in your country). We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided us with personal data, please contact us so we can promptly delete it.</p>
+        <h2>5. Local On-Device Storage</h2>
+        <p>Flutter Book uses local device storage (Hive, SharedPreferences, SQLite, and Sembast) to store your completed topics, quiz scores, daily streaks, bookmarks, theme mode, and offline database lab demos. You can erase all local data at any time by clearing the app's storage in your device settings or uninstalling the app.</p>
 
-    <h2>7. Your Privacy &amp; Data Rights (GDPR &amp; US State Privacy)</h2>
-    <p>Depending on your location (including the EEA, UK, Switzerland, California, and other US states with privacy laws), you may have the following rights:</p>
-    <ul>
-        <li><strong>Access &amp; Correction:</strong> Request access to or correction of personal data we hold about you.</li>
-        <li><strong>Deletion:</strong> Request deletion of your account and any associated personal data.</li>
-        <li><strong>Withdraw Consent / Opt Out of Targeted Advertising:</strong> Withdraw ad consent or opt out of personalized advertising ("sharing" under CCPA/CPRA) at any time via <strong>Settings → Privacy &amp; Ad Preferences</strong> (where applicable) or your device's ad settings.</li>
-    </ul>
-    <p>To exercise any data access or deletion request, please email us using the contact details below.</p>
+        <h2>6. Data Security &amp; Retention</h2>
+        <p>All data transmitted between Flutter Book and Google/Firebase servers is encrypted in transit using HTTPS/TLS. We do not sell your personal information. Analytics and advertising identifiers are retained according to Google Firebase and Google AdMob standard retention schedules. If you created a demo account in the Firebase Auth lab, you may request permanent deletion at any time by emailing us.</p>
 
-    <h2>8. Changes to This Privacy Policy</h2>
-    <p>We may update this Privacy Policy from time to time to reflect changes in our app features, third-party services, or legal requirements. Any updates will be posted on this page with an updated "Last Updated" date.</p>
+        <h2>7. Children's Privacy</h2>
+        <p>Flutter Book is an educational tool intended for general programming learners and is not directed to children under the age of 13 (or the minimum age of digital consent in your jurisdiction). We do not knowingly collect personally identifiable information from children under 13. If you believe a child has provided personal data through our Service, please contact us immediately and we will delete it promptly.</p>
 
-    <div class="contact-info">
-        <h2>Contact Us</h2>
-        <p>If you have any questions about this Privacy Policy or your data rights, please contact us:</p>
-        <p><strong>Developer:</strong> Abdulla Al Noman</p>
-        <p><strong>Email:</strong> <a href="mailto:abdulla14140@gmail.com">abdulla14140@gmail.com</a></p>
-        <p><strong>Website:</strong> <a href="https://noman.hibee.bd/" target="_blank" rel="noopener noreferrer">https://noman.hibee.bd/</a></p>
-    </div>
+        <h2>8. Your Privacy Rights (GDPR, UK GDPR &amp; US State Laws)</h2>
+        <p>Depending on your region (including the EEA, UK, Switzerland, California, and other US states), you have the right to:</p>
+        <ul>
+            <li><strong>Access &amp; Correction:</strong> Request details about or correction of any personal data associated with your use of our Firebase demo features.</li>
+            <li><strong>Data &amp; Account Deletion:</strong> Request deletion of any Firebase Auth demo account or associated data by contacting us at <a href="mailto:abdulla14140@gmail.com">abdulla14140@gmail.com</a> (requests are processed within 30 days).</li>
+            <li><strong>Withdraw Consent / Opt Out of Targeted Ads:</strong> Manage your ad preferences anytime via <strong>Settings &rarr; Privacy &amp; Ad Preferences</strong> (where applicable) or your device's advertising settings.</li>
+        </ul>
+
+        <h2>9. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy periodically as we add new educational features or comply with updated platform and legal requirements. Any changes will be posted on this page with an updated "Last Updated" date.</p>
+
+        <section class="contact-card">
+            <h2>Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, Google Play Data Safety, or data deletion requests, please reach out:</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <span>Developer</span>
+                    Abdulla Al Noman
+                </div>
+                <div class="contact-item">
+                    <span>Email</span>
+                    <a href="mailto:abdulla14140@gmail.com">abdulla14140@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>Website</span>
+                    <a href="https://noman.hibee.bd/" target="_blank" rel="noopener noreferrer">noman.hibee.bd</a>
+                </div>
+                <div class="contact-item">
+                    <span>Google Play</span>
+                    <a href="https://play.google.com/store/apps/details?id=com.abdullaalnoman.flutterbook" target="_blank" rel="noopener noreferrer">Flutter Book App</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Abdulla Al Noman &middot; Flutter Book. All rights reserved.
+    </footer>
 </div>
-
 </body>
 </html>

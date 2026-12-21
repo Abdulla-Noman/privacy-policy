@@ -3,88 +3,250 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - Flutter Book</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <meta name="description" content="Official Terms of Service for Flutter Book mobile application.">
+    <title>Terms of Service — Flutter Book</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --bg: #f1f5f9;
+            --surface: #ffffff;
+            --surface-muted: #f8fafc;
+            --border: #e2e8f0;
+            --text: #334155;
+            --text-strong: #0f172a;
+            --text-muted: #64748b;
+            --accent: #0284c7;
+            --accent-soft: #e0f2fe;
+            --accent-deep: #0369a1;
+            --shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.12), 0 4px 12px -4px rgba(15, 23, 42, 0.06);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #0b1120;
+                --surface: #131c2e;
+                --surface-muted: #0f172a;
+                --border: #1e293b;
+                --text: #cbd5e1;
+                --text-strong: #f8fafc;
+                --text-muted: #94a3b8;
+                --accent: #38bdf8;
+                --accent-soft: rgba(56, 189, 248, 0.12);
+                --accent-deep: #7dd3fc;
+                --shadow: 0 16px 40px -12px rgba(0, 0, 0, 0.5);
+            }
+        }
+
+        * { box-sizing: border-box; }
+
         body {
-            font-family: 'Inter', sans-serif;
-            line-height: 1.6;
-            color: #334155;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            background-color: #f8fafc;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+            margin: 0;
+            padding: 32px 16px 56px;
+            -webkit-font-smoothing: antialiased;
         }
-        .card {
-            background: white;
-            padding: 40px;
-            border-radius: 24px;
-            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+
+        .container { max-width: 860px; margin: 0 auto; }
+
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 20px;
         }
-        h1 {
-            color: #0f172a;
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text-strong);
             font-weight: 800;
-            font-size: 2.5rem;
-            margin-bottom: 0.5rem;
+            font-size: 1.15rem;
+            letter-spacing: -0.02em;
         }
-        h2 {
-            color: #1e293b;
+
+        .brand-badge {
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, #0284c7, #38bdf8);
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 0.95rem;
+            box-shadow: 0 4px 12px rgba(2, 132, 199, 0.35);
+        }
+
+        .nav-links {
+            display: inline-flex;
+            gap: 8px;
+            background: var(--surface);
+            padding: 5px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+        }
+
+        .nav-links a {
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--text-muted);
+        }
+
+        .nav-links a.active {
+            background: var(--accent-soft);
+            color: var(--accent-deep);
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 44px 42px;
+            box-shadow: var(--shadow);
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
             font-weight: 700;
-            margin-top: 2rem;
-            border-bottom: 2px solid #f1f5f9;
-            padding-bottom: 0.5rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-deep);
+            background: var(--accent-soft);
+            padding: 5px 12px;
+            border-radius: 999px;
+            margin-bottom: 14px;
         }
-        .last-updated {
-            color: #64748b;
-            font-size: 0.9rem;
-            margin-bottom: 2rem;
+
+        h1 {
+            color: var(--text-strong);
+            font-weight: 800;
+            font-size: 2.25rem;
+            line-height: 1.2;
+            letter-spacing: -0.03em;
+            margin: 0 0 10px;
         }
-        .contact-info {
-            background: #f1f5f9;
-            padding: 20px;
-            border-radius: 12px;
-            margin-top: 2rem;
+
+        .meta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            color: var(--text-muted);
+            font-size: 0.88rem;
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--border);
         }
-        @media (max-width: 600px) {
-            body { padding: 20px 15px; }
-            .card { padding: 25px; }
-            h1 { font-size: 1.8rem; }
+
+        h2 {
+            color: var(--text-strong);
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin: 2rem 0 0.7rem;
+            padding-bottom: 0.45rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        p { margin: 0 0 1rem; }
+        a { color: var(--accent); text-decoration: none; font-weight: 600; }
+        a:hover { text-decoration: underline; }
+
+        .contact-card {
+            background: var(--surface-muted);
+            border: 1px solid var(--border);
+            padding: 24px 26px;
+            border-radius: 16px;
+            margin-top: 2.2rem;
+        }
+
+        .contact-card h2 {
+            margin-top: 0;
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.82rem;
+            margin-top: 24px;
+        }
+
+        @media (max-width: 640px) {
+            body { padding: 18px 12px 40px; }
+            .card { padding: 26px 20px; border-radius: 18px; }
+            h1 { font-size: 1.75rem; }
         }
     </style>
 </head>
 <body>
+<div class="container">
+    <header class="top-nav">
+        <a class="brand" href="./">
+            <span class="brand-badge">FB</span>
+            <span>Flutter Book</span>
+        </a>
+        <nav class="nav-links" aria-label="Legal Navigation">
+            <a href="./">Privacy Policy</a>
+            <a href="./terms.html" class="active">Terms of Service</a>
+        </nav>
+    </header>
 
-<div class="card">
-    <h1>Terms of Service</h1>
-    <p class="last-updated">Last Updated: February 24, 2025</p>
+    <main class="card">
+        <span class="eyebrow">Official Legal Document</span>
+        <h1>Terms of Service</h1>
+        <div class="meta-row">
+            <span><strong>Last Updated:</strong> December 21, 2026</span>
+            <span><strong>Developer:</strong> Abdulla Al Noman</span>
+        </div>
 
-    <p>Welcome to <strong>Flutter Book</strong>. These Terms govern your use of the application developed by Abdulla Al Noman. By using the app, you agree to these terms.</p>
+        <p>Welcome to <strong>Flutter Book</strong>. These Terms of Service govern your use of the Flutter Book mobile application developed and operated by <strong>Abdulla Al Noman</strong>. By downloading or using the app, you agree to these terms and our <a href="./">Privacy Policy</a>.</p>
 
-    <h2>1. Educational Use</h2>
-    <p>Flutter Book provides curriculum and code examples for learning purposes. You are granted a license to use the provided code snippets in your own personal and commercial projects. However, you may not redistribute the app's curriculum to create a competing product.</p>
+        <h2>1. Educational License</h2>
+        <p>Flutter Book provides interactive Flutter widget examples, UI templates, quizzes, and reference code for learning purposes. You are granted a non-exclusive license to use the provided code snippets in your own personal and commercial Flutter applications. You may not repackage, scrape, or redistribute the app's full curriculum or UI showcase collection as a competing app or template marketplace.</p>
 
-    <h2>2. AI Assistance Disclaimer</h2>
-    <p>The AI Chat features (Gemini/OpenAI) are provided for educational guidance. While we strive for accuracy, AI-generated code should always be verified against official Flutter documentation before production use. We are not liable for errors in AI-generated content.</p>
+        <h2>2. Advertisements &amp; Optional Rewarded Unlocks</h2>
+        <p>Flutter Book is supported by Google AdMob advertisements (Banner, Interstitial, and optional Rewarded ads). Choosing to watch a Rewarded ad temporarily unlocks select in-app features (such as code copying or gallery previews) for the stated duration. Attempting to tamper with, block, or generate invalid ad traffic violates these terms.</p>
 
-    <h2>3. User Accounts</h2>
-    <p>If you create an account via Firebase, you are responsible for maintaining its security. We use Cloud Firestore to sync your progress; however, we are not liable for data loss due to unforeseen technical failures.</p>
+        <h2>3. AI &amp; Code Accuracy Disclaimer</h2>
+        <p>Interactive AI demos (Google Gemini) and reference examples are provided for educational guidance. While we strive for clean, up-to-date code, always test and verify snippets against official Flutter and Dart documentation before deploying to production.</p>
 
-    <h2>4. Prohibited Conduct</h2>
-    <p>Users agree not to attempt to decompile, reverse engineer, or scrape the application. Abuse of AI features to generate harmful content is strictly prohibited.</p>
+        <h2>4. Optional Demo Accounts</h2>
+        <p>If you test the optional Firebase Authentication or Firestore demo labs, you are responsible for maintaining the confidentiality of any credentials you enter. Demo data may be cleared periodically for maintenance.</p>
 
-    <h2>5. Limitation of Liability</h2>
-    <p>Abdulla Al Noman shall not be liable for any damages resulting from the use or inability to use the application, including but not limited to loss of data or profits.</p>
+        <h2>5. Prohibited Conduct</h2>
+        <p>You agree not to reverse engineer, decompile, scrape, or abuse the application, its APIs, or third-party integrations, nor use AI demo features to generate harmful, illegal, or abusive content.</p>
 
-    <h2>6. Governing Law</h2>
-    <p>These terms are governed by the laws of <strong>Bangladesh</strong>.</p>
+        <h2>6. Limitation of Liability</h2>
+        <p>Flutter Book is provided "as is" without warranties of any kind. To the maximum extent permitted by law, Abdulla Al Noman shall not be liable for any indirect, incidental, or consequential damages arising from your use of or inability to use the application.</p>
 
-    <div class="contact-info">
-        <h2>Contact Us</h2>
-        <p>Questions? Reach out via email:</p>
-        <p><strong>Email:</strong> abdulla14140@gmail.com</p>
-        <p><strong>Website:</strong> <a href="https://noman.hibee.bd/">https://noman.hibee.bd/</a></p>
-    </div>
+        <h2>7. Governing Law</h2>
+        <p>These Terms of Service are governed by the laws of <strong>Bangladesh</strong>.</p>
+
+        <section class="contact-card">
+            <h2>Contact Us</h2>
+            <p>Have questions about these terms? Reach out anytime:</p>
+            <p><strong>Email:</strong> <a href="mailto:abdulla14140@gmail.com">abdulla14140@gmail.com</a><br>
+            <strong>Website:</strong> <a href="https://noman.hibee.bd/" target="_blank" rel="noopener noreferrer">https://noman.hibee.bd/</a></p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2026 Abdulla Al Noman &middot; Flutter Book. All rights reserved.
+    </footer>
 </div>
-
 </body>
 </html>
